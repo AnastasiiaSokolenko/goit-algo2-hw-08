@@ -24,7 +24,6 @@ class LRUCache:
 
 
 # Функції БЕЗ кешу
-
 def range_sum_no_cache(array, left, right):
     """Return sum of array[left : right + 1] without caching."""
     return sum(array[left:right + 1])
@@ -36,7 +35,6 @@ def update_no_cache(array, index, value):
 
 
 # Функції З LRU-кешем
-
 CACHE_CAPACITY = 1000
 lru_cache = LRUCache(CACHE_CAPACITY)
 
@@ -74,7 +72,6 @@ def update_with_cache(array, index, value):
 
 
 # Генератор запитів (згідно з умовою завдання)
-
 def make_queries(n, q, hot_pool=30, p_hot=0.95, p_update=0.03):
     hot = [(random.randint(0, n//2), random.randint(n//2, n-1))
            for _ in range(hot_pool)]
